@@ -1,0 +1,6 @@
+fastapi==0.143.3
+uvicorn==0.54.0
+aiomysql==0.3.2
+cryptography==50.0.2
+sqlalchemy==2.0.41
+bcrypt==4.2.1
