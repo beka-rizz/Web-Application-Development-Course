@@ -87,13 +87,3 @@ Consecutive dates form a run. The current streak is the run that reaches today o
 Every route, query parameter, and error is in [docs/API.md](docs/API.md). Interactive docs are at `/docs`.
 
 Import `postman/Streakline.postman_collection.json` and run the collection from the top while the stack is up. It registers a new account on each run. It does not depend on a user that already exists.
-
-## Defense walkthrough
-
-1. Open http://localhost:8080 logged out. The home page has no habit form. Explore is readable.
-2. Sign up. The desk replaces the guest home. Create a category, then a habit in that category.
-3. Log today with a note, then **Log the last 5 days**. The current streak becomes 5.
-4. Edit the habit and set it to public. Search the ledger for the note. Reload: the `q` parameter is still in the address.
-5. Log out. Open the habit on the board. The dates are there. The note is not.
-6. Sign up as someone else. Their habit list is empty. The first person's habit page is not editable from this account.
-7. In Postman, run the collection. Open http://localhost:3000/docs and `docs/API.md` beside it.
