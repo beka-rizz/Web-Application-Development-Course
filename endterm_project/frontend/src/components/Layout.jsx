@@ -14,6 +14,7 @@ export default function Layout() {
       await signOut();
     } catch (error) {
       setNavError(error.message);
+    } finally {
       setLeaving(false);
     }
   }
